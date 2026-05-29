@@ -253,6 +253,8 @@ rviz2 -d config/fastlio2_sil.rviz
 
 ## 12. 面试讲法
 
+更完整的面试材料见 [INTERVIEW_NOTES.md](INTERVIEW_NOTES.md)。
+
 可以这样说：
 
 ```text

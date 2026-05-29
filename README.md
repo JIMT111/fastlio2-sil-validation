@@ -7,6 +7,7 @@
 ## 仓库内容
 
 - `docs/FASTLIO2_SIL_RUNBOOK.md`：中文复现手册，包含每条关键命令的目的、通过标准、失败含义和面试讲法。
+- `docs/INTERVIEW_NOTES.md`：面试讲解笔记，包含一分钟项目介绍、关键追问、证据和简历写法。
 - `config/fast_lio_mid360s.example.yaml`：MID360S + FAST-LIO2 配置参考。
 - `config/fastlio2_sil.rviz`：只显示 FAST-LIO2 输出的 RViz 配置。
 - `evidence/fastlio2_sil_validation_20260529.md`：2026-05-29 实测验证报告。
@@ -77,4 +78,4 @@ rviz2 -d config/fastlio2_sil.rviz
 - 单段内最大位姿跳变约 `0.0045 m`，未见明显跳变或漂移。
 - 本次包运动量较小，只能说明低动态/小运动量下稳定，不能夸大为强动态漂移压力测试。
 
-完整步骤和验收证据见 [docs/FASTLIO2_SIL_RUNBOOK.md](docs/FASTLIO2_SIL_RUNBOOK.md) 和 [evidence/fastlio2_sil_validation_20260529.md](evidence/fastlio2_sil_validation_20260529.md)。
+完整步骤和验收证据见 [docs/FASTLIO2_SIL_RUNBOOK.md](docs/FASTLIO2_SIL_RUNBOOK.md)、[docs/INTERVIEW_NOTES.md](docs/INTERVIEW_NOTES.md) 和 [evidence/fastlio2_sil_validation_20260529.md](evidence/fastlio2_sil_validation_20260529.md)。
